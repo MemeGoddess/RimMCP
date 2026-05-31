@@ -3,7 +3,9 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.9.34902.65
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RimMCP", "Source\RimMCP.csproj", "{59ABC3A0-60D8-4D4C-B162-3FDF558AC182}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "RimMCP", "Source\RimMCP.csproj", "{59ABC3A0-60D8-4D4C-B162-3FDF558AC182}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RimMCP.Tools", "RimMCP.Tools\RimMCP.Tools.csproj", "{6F468D7C-3BE0-4FA7-8895-9198B6B1EAC4}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -15,6 +17,10 @@ Global
 		{59ABC3A0-60D8-4D4C-B162-3FDF558AC182}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{59ABC3A0-60D8-4D4C-B162-3FDF558AC182}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{59ABC3A0-60D8-4D4C-B162-3FDF558AC182}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6F468D7C-3BE0-4FA7-8895-9198B6B1EAC4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6F468D7C-3BE0-4FA7-8895-9198B6B1EAC4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6F468D7C-3BE0-4FA7-8895-9198B6B1EAC4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6F468D7C-3BE0-4FA7-8895-9198B6B1EAC4}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
